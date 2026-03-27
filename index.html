@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil d'Elias Francheteau</title>
+    <style>
+        /* --- STYLE CSS UNIFIÉ (CORRIGÉ) --- */
+
+        body {
+            /* Fond de page très clair, comme dans image_2.png */
+            background-color: #f7f9fc;
+            color: rgb(30, 30, 30);
+            font-family: Courier, monospace; /* Police monospace comme demandé */
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Centre tout le contenu de la page */
+            padding-top: 50px;
+        }
+
+        /* Conteneur principal pour garantir que tout est centré */
+        .container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* --- STYLE POUR LES TITRES ET LE TEXTE --- */
+        h1, h2, h3 {
+            color: #228B22; /* Le vert demandé */
+            margin-top: 10px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        /* --- STYLE POUR LES CARTES (LE COEUR DU PROBLÈME) --- */
+        /* C'est ici que j'ai remis les limites de la "case" */
+        .card {
+            background-color: #90D5FF; /* Ta couleur de référence à l'INTÉRIEUR */
+            padding: 40px;
+            width: 500px; /* Largeur fixe pour recréer l'effet "carré/case" de image_2.png */
+            text-align: center;
+            border-radius: 8px; /* Bords arrondis comme image_2.png */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Petite ombre pour la profondeur */
+            margin-bottom: 20px; /* Espace entre les deux cases */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Aligne le contenu à l'intérieur */
+        }
+
+        /* --- STYLE POUR LES PHOTOS (ROND) --- */
+        .img-circle {
+            border-radius: 50%; /* Pour qu'elle soit ronde */
+            width: 150px;
+            height: 150px;
+            object-fit: cover; /* Évite que l'image soit déformée */
+            margin: 20px 0;
+            border: 3px solid white; /* Bord blanc comme image_3.png */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* --- LE BOUTON DÉCOUVRIR LE WAGON --- */
+        .btn-blue {
+            background-color: #7479da; /* Ton violet/bleu de base */
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-blue:hover {
+            background-color: #5a5fb9; /* Un peu plus foncé au survol */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Hello, my name is Elias Francheteau 😎</h1>
+            <img src="images/profile.jpg" alt="Ma photo de profil" class="img-circle">
+            <p>Hello, my name is Elias and I study at IESEG School of Management on the Lille campus.</p>
+            <a href="https://www.lewagon.com" class="btn-blue" target="_blank">Discover Le Wagon</a>
+        </div>
+
+        <div class="card">
+            <h2>My passion 😎</h2>
+            <img src="images/photo11.jpg" alt="Photo d'athlétisme" class="img-circle">
+            <p>I’m passionate about athletics; I did it for six years. I love this sport because it has given me so much. I learned endurance, how to never give up, and I loved the adrenaline rush of competition before the race. I specialized in sprinting.</p>
+        </div>
+    </div>
+
+</body>
+</html>
+        <div class="card">
+            <h2>LIFE</h2>
+            <p>I enjoy studying, travelling to discover new cltures, listening to music and playing sports </strong>.</p>
+        </div>
+    </div>
+</body>
+</html>
